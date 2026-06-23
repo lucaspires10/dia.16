@@ -1,0 +1,64 @@
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background-color: #1786bd;
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+}
+
+.informacoes {
+  background-color: #c5e2f0;
+  border-radius: 16px;
+  padding: 35px;
+  width: 330px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 10px 15px -3px rgba(0, 0, 0, 0.03);
+  margin-bottom: 30px;
+}
+
+.informacoes p {
+  font-size: 1rem;
+  margin: 16px 0;
+  color: #4a5568;
+}
+
+.informacoes b {
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.informacoes span {
+  color: #4f46e5;
+  font-weight: 500;
+  margin-left: 6px;
+}
+
+button {
+  background-color: #1a1a1a;
+  color: #1786bd;
+  border: none;
+  padding: 12px 30px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #00aaff;
+}

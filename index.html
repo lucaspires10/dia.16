@@ -1,0 +1,30 @@
+<html>
+  <head>
+    <title>Cartão Apresentação</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Cartão de Aprensentação</h1>
+    <div class="informacoes">
+      <p><b>Nome:</b> <span id="nome"></span></p>
+      <p><b>Idade:</b> <span id="idade"></span></p>
+      <p><b>Jogo Favorito:</b> <span id="jogo"></span></p>
+      <p><b>Cidade:</b> <span id="cidade"></span></p>
+    </div>
+    <div class="controle">
+      <button onclick="personalizar()">Personalizar cartão</button>
+    </div>
+    <script>
+      function personalizar() {
+        let indentidade = prompt("Qual é seu nome?");
+        let anos = prompt("Qual é sua idade?");
+        let jogo = prompt("Qual é seu Jogo Favorito?");
+        let mora = prompt("Qual é sua cidade?");
+        document.getElementById("nome").innerText = indentidade;
+        document.getElementById("idade").innerText = anos;
+        document.getElementById("jogo").innerText = jogo;
+        document.getElementById("cidade").innerText = mora;
+      }
+    </script>
+  </body>
+</html>
